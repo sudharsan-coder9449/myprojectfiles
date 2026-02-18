@@ -1,0 +1,211 @@
+/* ===== GLOBAL DARK ===== */
+body.dark {
+  background: #020617;
+  color: #e5e7eb;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+body.dark .nav-container {
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* ===== MAIN CARD ===== */
+body.dark .dashboard-card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 25px;
+}
+
+/* ===== TEXT FIX ===== */
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark span {
+  color: #e5e7eb;
+}
+
+/* ===== SUMMARY BOXES ===== */
+.stat-container {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.stat-box {
+  flex: 1;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+body.dark .stat-box.total {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+body.dark .stat-box.present {
+  background: #064e3b;
+  color: #d1fae5;
+}
+
+body.dark .stat-box.absent {
+  background: #7f1d1d;
+  color: #fee2e2;
+}
+
+/* ===== TABLE ===== */
+body.dark table {
+  width: 100%;
+  background: #020617;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+body.dark th {
+  background: #020617;
+  color: #93c5fd;
+  padding: 14px;
+  border-bottom: 1px solid #1e293b;
+}
+
+body.dark td {
+  padding: 14px;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* ===== ATTENDANCE BUTTONS ===== */
+.att-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.att-present {
+  background: #16a34a;
+  color: white;
+}
+
+.att-absent {
+  background: #dc2626;
+  color: white;
+}
+
+/* ===== LOGOUT ===== */
+.logout-btn {
+  background: #dc2626;
+  color: white;
+  border-radius: 6px;
+  padding: 8px 16px;
+}
+
+
+
+/* HOME LAYOUT */
+.home-wrapper {
+  padding: 40px;
+}
+
+.home-card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 15px;
+}
+
+/* DATE */
+.date-text {
+  color: #9ca3af;
+}
+
+/* SUMMARY */
+.summary-row {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.summary-box {
+  padding: 15px 25px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 150px;
+  font-weight: 500;
+}
+
+.summary-box strong {
+  display: block;
+  font-size: 22px;
+}
+
+.summary-box.total {
+  background: #e0e7ff;
+}
+
+.summary-box.present {
+  background: #dcfce7;
+}
+
+.summary-box.absent {
+  background: #fee2e2;
+}
+
+/* TABLE */
+.att-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.att-table th,
+.att-table td {
+  padding: 14px;
+  border-bottom: 1px solid #1f2933;
+}
+
+/* BUTTONS */
+.att-btn {
+  padding: 6px 14px;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.att-present {
+  background: #16a34a;
+  color: white;
+  opacity: 0.4;
+}
+
+.att-absent {
+  background: #dc2626;
+  color: white;
+  opacity: 0.4;
+}
+
+.att-btn.active {
+  opacity: 1;
+}
+
+/* DARK MODE SUPPORT */
+body.dark .home-card {
+  background: #020617;
+}
+
+body.dark .summary-box.total {
+  background: #1e1b4b;
+}
+
+body.dark .summary-box.present {
+  background: #052e16;
+}
+
+body.dark .summary-box.absent {
+  background: #450a0a;
+}
